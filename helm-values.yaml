@@ -33,5 +33,5 @@ SET CLUSTER SETTING kv.snapshot_rebalance.max_rate = '128 MiB';
 SET CLUSTER SETTING rocksdb.min_wal_sync_interval = '500us';
 SET CLUSTER SETTING kv.range_merge.queue_enabled = false;
 SET CLUSTER SETTING cluster.organization = 'VMWare';
-SET CLUSTER SETTING enterprise.license = 'crl-0-EIDhn8gGGAIiBlZNV2FyZQ';
+SET CLUSTER SETTING enterprise.license = '8888888';
 \q
